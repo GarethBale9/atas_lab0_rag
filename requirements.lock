@@ -1,0 +1,10 @@
+faiss-cpu==1.9.0.post1
+jupyter==1.1.1
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-openai==0.2.14
+notebook==7.3.2
+openai==1.58.1
+pypdf==5.1.0
+python-dotenv==1.0.1
+streamlit==1.41.1
